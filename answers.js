@@ -1,15 +1,9 @@
 // Each entry uses { code, hashes }. See README.md for the format.
 const answers = [
   {
-    code: 'U5_7_2_9',
+    code: 'C8_3_7_4',
     hashes: [
-      '29f290277a95a7bfff52dd2018a0d8bc2effbaf686292bc7033b1e46b2c530ff',
-    ],
-  },
-  {
-    code: 'U8_6',
-    hashes: [
-      'a57712a775b5a07187ee39381f4b349acbdd4d6b6fc9e9e9ab2e9483075c8f14',
+      '74f61299776264f1a8240c9638a7bd843003e77c8a923f15e00ea43c1ea3dce8',
     ],
   },
   {
@@ -22,6 +16,36 @@ const answers = [
     code: 'W9_8',
     hashes: [
       'd6478435cc0787f543c4cba5a3abba9bc294ecdb1630b821e6e9e579f1839175',
+    ],
+  },
+  {
+    code: 'U5_7_2_9',
+    hashes: [
+      '29f290277a95a7bfff52dd2018a0d8bc2effbaf686292bc7033b1e46b2c530ff',
+    ],
+  },
+  {
+    code: 'U8_6',
+    hashes: [
+      'a57712a775b5a07187ee39381f4b349acbdd4d6b6fc9e9e9ab2e9483075c8f14',
+    ],
+  },
+  {
+    code: 'Z10',
+    hashes: [
+      'b9e73fec52be81ee446046431e72944bc5eaeb01dbec321be16d2d6ba22872dc',
+    ],
+  },
+  {
+    code: 'A3_7_3_4_5',
+    hashes: [
+      '522885c245832f617af0aac192b8dd0213a350590116bec7a89a88148ef3e008',
+    ],
+  },
+  {
+    code: 'A7_10',
+    hashes: [
+      '34124ccc227db947cd35042ad5e0e81aa9b7d12d9a2494fd9680459ef46d588b',
     ],
   },
   {
