@@ -1,9 +1,13 @@
-# Beat The Dragon Twin
+# Beat The Dragon Twins
 
-[Open the puzzle](https://markma7373.github.io/beatthedragontwin/)
+[Open the puzzle](https://markma7373.github.io/beatthedragontwins/)
 
-Your opponent plays Hollow Trees, Eureka, and Ugin, the Spirit Dragon.
-You also have Hollow Trees and Eureka. Choose a third card that wins both on the play and on the draw for a 6–0 (WW) result.
+Your opponents are the dragon twins:
+
+1. Hollow Trees, Eureka, and Ugin, the Spirit Dragon.
+2. Hollow Trees, Eureka, and Nicol Bolas, Planeswalker.
+
+You also have Hollow Trees and Eureka. Choose a third card that wins against **BOTH DRAGONS** both on the play and on the draw for a 12–0 (WW and WW) result.
 The homepage shows Nicol Bolas and Ugin side by side.
 
 ## Customize the puzzle

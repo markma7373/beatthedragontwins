@@ -1,5 +1,5 @@
 const puzzle = {
-  title: 'Beat The Dragon Twin',
+  title: 'Beat The Dragon Twins',
 };
 
 const heading = document.getElementById('puzzle-title');

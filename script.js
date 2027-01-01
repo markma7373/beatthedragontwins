@@ -202,8 +202,8 @@ const solved = new Map();
 
 try {
   const current = localStorage.getItem(storageKey);
-  const migrate = current === null && projectPath === '/beatthedragontwin/';
-  const saved = JSON.parse(migrate ? localStorage.getItem('3cb:/beatthespiritdragon/:solved') : current);
+  const migrate = current === null && projectPath === '/beatthedragontwins/';
+  const saved = JSON.parse(migrate ? (localStorage.getItem('3cb:/beatthedragontwin/:solved') ?? localStorage.getItem('3cb:/beatthespiritdragon/:solved')) : current);
   for (const { id } of rows) {
     if (typeof saved?.[id] === 'string' && saved[id].trim()) {
       solved.set(id, formatCardName(saved[id], id));
