@@ -1,6 +1,12 @@
 // Each entry uses { code, hashes }. See README.md for the format.
 const answers = [
   {
+    code: 'C7_2_8',
+    hashes: [
+      '152b6e3ccd325f781993a9bf4bda5281bbc701179df7f0de72757fed0f32adcf',
+    ],
+  },
+  {
     code: 'C8_3_7_4',
     hashes: [
       '74f61299776264f1a8240c9638a7bd843003e77c8a923f15e00ea43c1ea3dce8',
@@ -28,6 +34,24 @@ const answers = [
     code: 'U8_6',
     hashes: [
       'a57712a775b5a07187ee39381f4b349acbdd4d6b6fc9e9e9ab2e9483075c8f14',
+    ],
+  },
+  {
+    code: 'G6_4_7',
+    hashes: [
+      '533f73224f94eeea0fa7378e683563586b59f87161159653ae7a138b2669b759',
+    ],
+  },
+  {
+    code: 'G9_2_9',
+    hashes: [
+      '2d854e01ec0c6bff1dc94b3efe7508a5e14b05671a107ada49eb5eb3e2c2f721',
+    ],
+  },
+  {
+    code: 'G9_9',
+    hashes: [
+      '3fefeb0a42f1da652cfae4a2f820f8d37d83094efd2e9c77da192328e9359719',
     ],
   },
   {
