@@ -1,14 +1,14 @@
-# 3CB Puzzle Template
+# Beat The Spirit Dragon
 
-Create a new repository with **Use this template**. Any repository name works.
-Edit the title in [puzzle.js](puzzle.js) to update the homepage and all browser
-tabs. The title is independent of the repository name. Serve the repository
-root through GitHub Pages on the main branch. No build or dependencies are required.
+[Open the puzzle](https://markma7373.github.io/beatthespiritdragon/)
+
+This Three Card Blind puzzle is under construction. Both decks and the answer list are pending.
+The portrait uses Ugin_Profile.png with the colorless card border.
 
 ## Customize a puzzle
 
 - Set `portrait` in puzzle.js to a relative image path or leave it empty.
-  The square frame defaults to the white card color. Change
+  The square frame uses the colorless card color. Change
   `--portrait-border` in style.css to customize it.
 - Replace both TBD descriptions and the appropriate card slots in rule.html.
   The unknown card uses the rightmost part of img/ans.png via the unknown-card class.

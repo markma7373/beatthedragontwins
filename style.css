@@ -7,7 +7,8 @@
   --divider: #424b5d;
   --control-border: #77849a;
   --answer-white: #fff7e6;
-  --portrait-border: var(--answer-white);
+  --answer-colorless: #b9c3d5;
+  --portrait-border: var(--answer-colorless);
   --answer-red: #ff929b;
   --focus: #9ccaff;
 }
@@ -382,7 +383,7 @@ td {
 }
 
 #answers [data-card-color="C"] {
-  color: #b9c3d5;
+  color: var(--answer-colorless);
 }
 
 #answers [data-card-color="A"] {

@@ -1,7 +1,7 @@
 // Set the title once for all pages. Leave portrait empty for a blank frame.
 const puzzle = {
-  title: '3CB Puzzle',
-  portrait: '',
+  title: 'Beat The Spirit Dragon',
+  portrait: './Ugin_Profile.png',
 };
 
 const heading = document.getElementById('puzzle-title');
