@@ -8,7 +8,7 @@
   --control-border: #77849a;
   --answer-white: #fff7e6;
   --answer-colorless: #b9c3d5;
-  --portrait-border: var(--answer-colorless);
+  --answer-gold: #ffda68;
   --answer-red: #ff929b;
   --focus: #9ccaff;
 }
@@ -33,52 +33,28 @@ a {
 
 .game-header {
   container-type: inline-size;
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 48%;
-  align-items: center;
-  column-gap: 2%;
-}
-
-.game-summary,
-.game-header .page-nav {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  text-wrap: balance;
-  gap: clamp(0.5rem, 3.6cqi, 1.5rem);
   line-height: 1.25;
-}
-
-.game-summary {
-  align-self: stretch;
-  padding-top: clamp(0.75rem, 3.6cqi, 1.5rem);
 }
 
 .game-header > h1 {
-  grid-column: 1 / -1;
   margin: 0;
-  line-height: 1.25;
   overflow-wrap: anywhere;
   font-size: max(1.1rem, 5cqi);
   font-weight: 500;
 }
 
 .game-header .page-nav {
-  max-width: 100%;
+  display: grid;
+  grid-template-columns: 52% auto 1fr;
+  align-items: baseline;
+  justify-items: start;
+  margin-block: 2.5cqi 3cqi;
   font-size: max(1rem, 3.5cqi);
   text-underline-offset: 0.15em;
 }
 
-.rules-group {
-  max-width: 100%;
-}
-
-.rules-hint {
-  display: block;
-  margin-top: 0.4cqi;
-  font-size: max(0.825rem, 2.97cqi);
-  color: #ff0000;
-  overflow-wrap: anywhere;
+.game-header .page-nav a:last-of-type {
+  margin-left: 6cqi;
 }
 
 .rules-link {
@@ -86,25 +62,32 @@ a {
   font-weight: 700;
 }
 
+.rules-hint {
+  grid-column: 1 / -1;
+  margin-top: 0.4cqi;
+  font-size: max(0.825rem, 2.97cqi);
+  color: #ff0000;
+}
+
+.portraits {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4%;
+  margin-bottom: 1cqi;
+}
+
 .portrait {
-  align-self: end;
-  position: relative;
-  /* Leave one third of the label line and its two 0.5rem gaps above the controls. */
-  top: calc((1lh + 1rem) * 2 / 3);
-  z-index: 2;
-  pointer-events: none;
+  display: block;
   box-sizing: border-box;
   width: 100%;
   height: auto;
   aspect-ratio: 1;
-  border: max(3px, 1cqi) solid var(--portrait-border);
+  object-fit: cover;
+  border: max(3px, 1cqi) solid var(--answer-colorless);
 }
 
-.portrait img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
+.portrait.bolas {
+  border-color: var(--answer-gold);
 }
 
 .info-page {
@@ -160,26 +143,12 @@ button:enabled:hover:not(.flip-button) {
 }
 
 #progress {
-  margin: auto 0 0;
+  margin: 0;
   font-size: max(1rem, 3.75cqi);
   font-weight: 700;
   color: var(--muted-text);
 }
 
-@container (max-width: 30rem) {
-  .game-summary,
-  .game-header .page-nav {
-    gap: 2.5cqi;
-  }
-
-  .game-header .page-nav {
-    flex-grow: 1;
-  }
-
-  .rules-group {
-    margin-bottom: auto;
-  }
-}
 
 #share-dialog {
   box-sizing: border-box;
@@ -377,7 +346,7 @@ td {
 }
 
 #answers [data-card-color="Z"] {
-  color: #ffda68;
+  color: var(--answer-gold);
 }
 
 #answers [data-card-color="C"] {

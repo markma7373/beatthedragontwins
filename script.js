@@ -201,11 +201,16 @@ function formatCardName(name, id) {
 const solved = new Map();
 
 try {
-  const saved = JSON.parse(localStorage.getItem(storageKey));
+  const current = localStorage.getItem(storageKey);
+  const migrate = current === null && projectPath === '/beatthedragontwin/';
+  const saved = JSON.parse(migrate ? localStorage.getItem('3cb:/beatthespiritdragon/:solved') : current);
   for (const { id } of rows) {
     if (typeof saved?.[id] === 'string' && saved[id].trim()) {
       solved.set(id, formatCardName(saved[id], id));
     }
+  }
+  if (migrate && saved) {
+    localStorage.setItem(storageKey, JSON.stringify(Object.fromEntries(solved)));
   }
 } catch {
   // The puzzle is playable when saved progress is unavailable.
@@ -417,7 +422,8 @@ resetProgress.addEventListener('click', () => {
   if (!window.confirm('Reset your progress? All solved answers will be cleared.')) return;
 
   try {
-    localStorage.removeItem(storageKey);
+    // An explicit empty record prevents reimport after reset.
+    localStorage.setItem(storageKey, '{}');
   } catch {
     feedback.textContent = 'Unable to reset saved progress.';
     return;

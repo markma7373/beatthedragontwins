@@ -1,17 +1,15 @@
-# Beat The Spirit Dragon
+# Beat The Dragon Twin
 
-[Open the puzzle](https://markma7373.github.io/beatthespiritdragon/)
+[Open the puzzle](https://markma7373.github.io/beatthedragontwin/)
 
 Your opponent plays Hollow Trees, Eureka, and Ugin, the Spirit Dragon.
 You also have Hollow Trees and Eureka. Choose a third card that wins both on the play and on the draw for a 6–0 (WW) result.
-The portrait uses Ugin_Profile.png with the colorless card border.
+The homepage shows Nicol Bolas and Ugin side by side.
 
-## Customize a puzzle
+## Customize the puzzle
 
-- Set `portrait` in puzzle.js to a relative image path or leave it empty.
-  The square frame uses the colorless card color. Change
-  `--portrait-border` in style.css to customize it.
-- Replace both TBD descriptions and the appropriate card slots in rule.html.
+- Edit the portraits in index.html and their border colors in style.css.
+- Edit the decks in rule.html.
   The unknown card uses the rightmost part of img/ans.png via the unknown-card class.
 - Review the card restrictions in note.html. Related puzzles are in others.html.
 - The empty list displays **0 of 0 answers found**. The entry field and Check

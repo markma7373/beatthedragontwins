@@ -3,28 +3,27 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Beat The Spirit Dragon</title>
-  <link rel="stylesheet" href="./style.css?v=full-title">
-  <script src="./puzzle.js" defer></script>
-  <script src="./answers.js?v=3" defer></script>
-  <script src="./script.js" defer></script>
+  <title>Beat The Dragon Twin</title>
+  <link rel="stylesheet" href="./style.css?v=twin">
+  <script src="./puzzle.js?v=twin" defer></script>
+  <script src="./answers.js?v=4" defer></script>
+  <script src="./script.js?v=twin" defer></script>
 </head>
 <body>
   <main>
     <header class="game-header">
-      <h1 id="puzzle-title">Beat The Spirit Dragon</h1>
-      <div class="game-summary">
-        <nav class="page-nav" aria-label="Game information">
-          <div class="rules-group">
-            <a class="rules-link" href="./rule.html?v=1">Rules</a>
-            <strong class="rules-hint">(See Challenge Deck Here)</strong>
-          </div>
-          <a href="./note.html">Notes</a>
-          <a href="./others.html">Others</a>
-        </nav>
-        <p id="progress" role="status">0 of 6 answers found</p>
+      <h1 id="puzzle-title">Beat The Dragon Twin</h1>
+      <nav class="page-nav" aria-label="Game information">
+        <a class="rules-link" href="./rule.html?v=1" aria-describedby="deck-hint">Rules</a>
+        <a href="./note.html">Notes</a>
+        <a href="./others.html">Others</a>
+        <strong class="rules-hint" id="deck-hint">(See Challenge Deck Here)</strong>
+      </nav>
+      <div class="portraits">
+        <img class="portrait bolas" src="./NicoBolas.png" width="256" height="256" alt="Nicol Bolas">
+        <img class="portrait" src="./Ugin_Profile.png" width="436" height="436" alt="Ugin">
       </div>
-      <div class="portrait" aria-hidden="true"></div>
+      <p id="progress" role="status">0 of 5 answers found</p>
     </header>
     <section class="guess-panel" aria-label="Submit an answer">
       <form id="guess-form">

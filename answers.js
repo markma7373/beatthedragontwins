@@ -13,12 +13,6 @@ const answers = [
     ],
   },
   {
-    code: 'Z5_6_10',
-    hashes: [
-      '145f64e0e4fbca28d94b4f2b2793bbe100aeb5da24e7fc79c4945c2aab6676a6',
-    ],
-  },
-  {
     code: 'W7_9',
     hashes: [
       'd5e9575b7f699e998288b2ec646ac349a87fb5647d5710a1c98dc911fd9d35b3',
