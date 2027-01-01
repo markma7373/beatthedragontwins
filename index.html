@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>3CB Puzzle</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./puzzle.js" defer></script>
+  <script src="./answers.js" defer></script>
+  <script src="./script.js" defer></script>
+</head>
+<body>
+  <main>
+    <header class="game-header">
+      <div class="game-summary">
+        <h1 id="puzzle-title">3CB Puzzle</h1>
+        <nav class="page-nav" aria-label="Game information">
+          <div class="rules-group">
+            <a class="rules-link" href="./rule.html">Rules</a>
+            <strong class="rules-hint">(See Challenge Deck Here)</strong>
+          </div>
+          <a href="./note.html">Notes</a>
+          <a href="./others.html">Others</a>
+        </nav>
+        <p id="progress" role="status">0 of 0 answers found</p>
+      </div>
+      <div class="portrait" aria-hidden="true"></div>
+    </header>
+    <section class="guess-panel" aria-label="Submit an answer">
+      <form id="guess-form">
+        <label for="guess">Card name</label>
+        <div class="guess-controls">
+          <div class="card-picker">
+            <input id="guess" name="guess" type="text" role="combobox" aria-autocomplete="list"
+              aria-controls="card-suggestions" aria-expanded="false" autocomplete="off" enterkeyhint="go" required>
+            <ul id="card-suggestions" role="listbox" aria-label="Card suggestions" hidden></ul>
+          </div>
+          <button type="submit">Check</button>
+        </div>
+      </form>
+      <p id="feedback" role="status"></p>
+    </section>
+    <table id="answers" aria-label="Puzzle answers" hidden>
+      <thead>
+        <tr>
+          <th scope="col">Code</th>
+          <th scope="col">Status</th>
+          <th scope="col">Card name</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <div class="progress-controls">
+      <button type="button" id="share-progress" aria-haspopup="dialog" hidden>Share Progress</button>
+      <button type="button" id="reset-progress" hidden>Reset progress</button>
+    </div>
+    <dialog id="share-dialog" aria-labelledby="share-title">
+      <h2 id="share-title">Share Progress</h2>
+      <div class="share-tabs" role="tablist" aria-label="Share format">
+        <button type="button" id="share-tab-text" role="tab" aria-selected="true" aria-controls="share-panel-text">Text</button>
+        <button type="button" id="share-tab-png" role="tab" aria-selected="false" aria-controls="share-panel-png" tabindex="-1">PNG</button>
+      </div>
+      <div id="share-panel-text" role="tabpanel" aria-labelledby="share-tab-text">
+        <textarea id="share-text" aria-label="Progress to share" rows="12" readonly autofocus></textarea>
+      </div>
+      <div id="share-panel-png" role="tabpanel" aria-labelledby="share-tab-png" hidden>
+        <canvas id="share-image" role="img" aria-label="Progress image preview"></canvas>
+        <button type="button" id="download-progress">Download PNG</button>
+        <p id="share-image-error" role="status" hidden></p>
+      </div>
+      <form method="dialog">
+        <button>Close</button>
+      </form>
+    </dialog>
+  </main>
+</body>
+</html>
