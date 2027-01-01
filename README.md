@@ -2,7 +2,8 @@
 
 [Open the puzzle](https://markma7373.github.io/beatthespiritdragon/)
 
-This Three Card Blind puzzle is under construction. Both decks and the answer list are pending.
+Your opponent plays Hollow Trees, Eureka, and Ugin, the Spirit Dragon.
+You also have Hollow Trees and Eureka. Choose a third card that wins both on the play and on the draw for a 6–0 (WW) result.
 The portrait uses Ugin_Profile.png with the colorless card border.
 
 ## Customize a puzzle
