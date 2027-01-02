@@ -151,6 +151,12 @@ const answers = [
     ],
   },
   {
+    code: 'Z7_6',
+    hashes: [
+      '733f5e70d1da58182659ddc11eae334ff2080b5704f8b858d3b67fd923d256bc',
+    ],
+  },
+  {
     code: 'Z10',
     hashes: [
       'b9e73fec52be81ee446046431e72944bc5eaeb01dbec321be16d2d6ba22872dc',
