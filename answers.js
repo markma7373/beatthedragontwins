@@ -163,6 +163,12 @@ const answers = [
     ],
   },
   {
+    code: 'A7_5_4',
+    hashes: [
+      'cd19c7e6bc087320c353d0623afbfdb4b31a19cae7b333b76708278f221628bc',
+    ],
+  },
+  {
     code: 'A9_7',
     hashes: [
       'c9a1ca28f8913087f4259031855134a2300a02c35cdeb91443f6814a946eebcd',
