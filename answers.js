@@ -133,6 +133,12 @@ const answers = [
     ],
   },
   {
+    code: 'Z5_9',
+    hashes: [
+      '8e4792155cac85ba942f0e42259337894a6df2f7aec3763717f24dcbddfd03d0',
+    ],
+  },
+  {
     code: 'Z6_2_3_5_4',
     hashes: [
       'eb26bc8468a1223d1efbdc971cb93ba8e3e4f2fd3860b4b8f27b877729a18507',
