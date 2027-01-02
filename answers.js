@@ -85,12 +85,6 @@ const answers = [
     ],
   },
   {
-    code: 'G5_8',
-    hashes: [
-      'a57288e1432d77204177e5774c3bb7d52bd2e113ebb130c41975d047f6d86095',
-    ],
-  },
-  {
     code: 'G6_4_7',
     hashes: [
       '533f73224f94eeea0fa7378e683563586b59f87161159653ae7a138b2669b759',
