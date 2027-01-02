@@ -127,12 +127,6 @@ const answers = [
     ],
   },
   {
-    code: 'A9_5',
-    hashes: [
-      '16a7e402c96fc391dc7aa3e813b54addf6fd6f5271de65937499f63c0545162d',
-    ],
-  },
-  {
     code: 'A9_7',
     hashes: [
       'c9a1ca28f8913087f4259031855134a2300a02c35cdeb91443f6814a946eebcd',
