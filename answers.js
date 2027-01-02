@@ -31,12 +31,6 @@ const answers = [
     ],
   },
   {
-    code: 'U5_7_2_9',
-    hashes: [
-      '29f290277a95a7bfff52dd2018a0d8bc2effbaf686292bc7033b1e46b2c530ff',
-    ],
-  },
-  {
     code: 'U7_9',
     hashes: [
       '96676e942bfda631a778c308f1ceea6f7472b71b12b2ff15da61a6a60acfe6ba',
