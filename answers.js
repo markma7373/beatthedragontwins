@@ -115,12 +115,6 @@ const answers = [
     ],
   },
   {
-    code: 'Z4_2_12',
-    hashes: [
-      'c93f17bfad8d002fc1af3547fd66273d5c3ab18f19168c9687ed01fe43bb6df4',
-    ],
-  },
-  {
     code: 'Z5_2_7',
     hashes: [
       'ce2acef941a0b3da799a28fe40b3aa767e1ab55e28ed6a7257cc9074784cc75b',
@@ -160,12 +154,6 @@ const answers = [
     code: 'Z10',
     hashes: [
       'b9e73fec52be81ee446046431e72944bc5eaeb01dbec321be16d2d6ba22872dc',
-    ],
-  },
-  {
-    code: 'A7_10',
-    hashes: [
-      '34124ccc227db947cd35042ad5e0e81aa9b7d12d9a2494fd9680459ef46d588b',
     ],
   },
   {
