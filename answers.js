@@ -144,4 +144,10 @@ const answers = [
       'c9a1ca28f8913087f4259031855134a2300a02c35cdeb91443f6814a946eebcd',
     ],
   },
+  {
+    code: 'A11_9',
+    hashes: [
+      '4669cb1624f3188bfc86e732c54eef7ee0327ce59a983c5c1d5d364c85c23adc',
+    ],
+  },
 ];
