@@ -37,12 +37,6 @@ const answers = [
     ],
   },
   {
-    code: 'U8_4',
-    hashes: [
-      'ece450fbcb81cbacbeb8356f5aa6d913b9e38678ce76b1df80684bd5df2994ae',
-    ],
-  },
-  {
     code: 'U8_6',
     hashes: [
       'a57712a775b5a07187ee39381f4b349acbdd4d6b6fc9e9e9ab2e9483075c8f14',
@@ -112,12 +106,6 @@ const answers = [
     code: 'Z10',
     hashes: [
       'b9e73fec52be81ee446046431e72944bc5eaeb01dbec321be16d2d6ba22872dc',
-    ],
-  },
-  {
-    code: 'A6_4_5',
-    hashes: [
-      '82fdab0dd92218ae376c861ec5271f8092a2b83e9ac971da827ec5f7990c892f',
     ],
   },
   {
